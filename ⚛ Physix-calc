@@ -1,0 +1,158 @@
+# ⚛ Physix calc
+
+A modern web-based physics calculator built with **HTML**, **CSS**, and **JavaScript**.
+
+Physix Lab helps high school students perform physics calculations quickly through an intuitive graphical interface. Instead of using a terminal, users can select a physics topic, choose a formula, enter the required values, and instantly receive the calculated result.
+
+---
+
+## ✨ Features
+
+* Modern and responsive user interface
+* Organized physics topics and formulas
+* Dynamic topic and formula selection
+* Flask backend for physics calculations
+* Clean separation between frontend and backend
+* Beginner-friendly project structure
+* Easy to extend with additional formulas
+
+---
+
+## 📚 Physics Topics
+
+* Motion (Kinematics)
+* Forces & Dynamics
+* Work & Energy
+* Electricity
+* Magnetism
+* Waves
+* Thermodynamics
+* Optics
+* Modern Physics
+* Nuclear Physics
+
+---
+
+## 🚀 Current Progress
+
+### ✅ Completed
+
+* Interactive web interface
+* Motion calculations
+* Flask backend integration
+* Dynamic input generation
+* Result display
+* Responsive layout
+
+### 🔄 In Progress
+
+* Forces & Dynamics
+* Work & Energy
+* Electricity
+* Magnetism
+* Waves
+* Thermodynamics
+* Optics
+* Modern Physics
+* Nuclear Physics
+
+---
+
+## 🛠️ Technologies Used
+
+### Backend
+
+* Python
+* Flask
+
+### Frontend
+
+* HTML5
+* CSS3
+* JavaScript (Vanilla)
+
+### Version Control
+
+* Git
+* GitHub
+
+---
+
+## 📁 Project Structure
+
+```text
+physics-calculator/
+│
+├── index.html
+├── script.js
+├── style.css
+│
+├──physics_calculator.code-workspace
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/nahor-dev/physix-calc.git
+```
+
+Move into the project folder:
+
+```bash
+cd physics-calculator
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+python app.py
+```
+
+Open your browser and visit:
+
+```
+http://127.0.0.1:5000
+```
+
+---
+
+## 🎯 Future Improvements
+
+* Complete all physics topics
+* Unit conversion system
+* Scientific calculator mode
+* Formula search
+* Step-by-step solutions
+* Interactive graphs
+* Dark mode
+* Mobile optimization
+* User accounts and saved calculations
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome. Feel free to fork the repository, open issues, or submit pull requests.
+
+---
+
+## 📄 License
+
+This project is open source and available under the MIT License.
+
+---
+
+## 👨‍💻 About This Project
+
+This project was created as a personal learning project to strengthen my understanding of Python, Flask, JavaScript, and web development while building a practical tool for high school physics.
+
+The long-term goal is to expand Physix Lab into a complete educational platform that helps students learn and solve physics problems through an interactive and modern interface.
