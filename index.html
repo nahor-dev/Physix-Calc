@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Physix Calc</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="wrap">
+    <h1 class="app-title">Physix Calc</h1>
+
+    <!-- Display Box -->
+    <div class="display" id="display">
+      <div class="display-label">Result</div>
+      <div class="display-formula" id="disp-formula">— select a formula below —</div>
+      <div class="display-result" id="disp-result"></div>
+      <div class="display-unit" id="disp-unit"></div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb" id="breadcrumb">
+      <span>Physics</span>
+    </div>
+
+    <!-- Main Topic Grid -->
+    <div id="main-view">
+      <div class="section-label">Topics</div>
+      <div class="grid grid-2" id="topic-grid"></div>
+    </div>
+
+    <!-- Sub-formula List -->
+    <div id="sub-view" style="display:none;">
+      <div class="section-label" id="sub-label">Formulas</div>
+      <div id="sub-back"></div>
+      <div class="grid grid-auto" id="sub-grid"></div>
+    </div>
+
+    <!-- Calculator Inputs -->
+    <div id="calc-view" style="display:none;">
+      <div id="calc-back"></div>
+      <div class="formula-box" id="calc-formula-box"></div>
+      <div class="inputs-area" id="calc-inputs"></div>
+      <div class="calc-actions">
+        <button class="btn-calc" onclick="compute()">Calculate</button>
+        <span class="err" id="calc-err"></span>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
